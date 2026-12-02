@@ -14,7 +14,9 @@ The Analyze tab accepts a 3–5 second microphone recording or upload. The built
 | Uncertain | The app could not confirm cough presence. There is no wet/dry assessment. |
 | Rejected | The clip failed a quality check or lacked convincing cough evidence. The report gives the reason. |
 
-Accepted and Uncertain can show **Create a chatbot prompt**. It combines the cough observation with optional self-reported duration, symptoms and possible triggers or exposures. Examples include sore throat, fever, mucus when coughing, a cold drink, smoke or possibly unsafe drinking water. Those choices are unconfirmed context and are not detector inputs. JavaScript generates copyable text in the browser. The app uses no chatbot API or API key. The user chooses whether and where to share the text. Rejected recordings hide the prompt option and changing the recording clears the old result.
+**Discuss with Gemini** is available after Accepted or Uncertain. Starting the chat sends the acoustic observation and any selected duration, symptoms or possible exposures as text context to Gemini. The recording stays in CoughSense, and the selections are not detector inputs. The server uses `GEMINI_API_KEY`, defaults to Gemini 3.5 Flash-Lite and retries transient server errors once. Rejected recordings hide chat, and switching recordings clears the local conversation.
+
+For Accepted recordings, **Download report** appears under the Recording guide. It saves the summary, technical report and spectrogram as a one-page PDF.
 
 ## Runtime flow
 
@@ -24,13 +26,13 @@ Accepted and Uncertain can show **Create a chatbot prompt**. It combines the cou
 2. **AST first pass.** Pretrained MIT Audio Spectrogram Transformer runs on 1.5-second windows with a 0.5-second hop and on the whole clip. It scores cough, throat clearing and speech. A direct acceptance needs a strong cough score of at least 0.50, margins over throat clearing and speech, and a neighboring window with supporting cough evidence of at least 0.20. Whole-clip scores provide context. Lower or conflicting evidence can yield Uncertain.
 3. **Corroboration for ambiguous clips.** CED-Tiny uses focused and context windows. YAMNet checks for overlapping evidence from the same event. The CoughSense V2 event classifier can provide additional support using a frozen Google HeAR embedding. The Final detector also searches for a separate cough-like event when the strongest event is ambiguous with throat clearing, requiring support from CED, YAMNet and the learned event classifier for that separate sound. This avoids treating throat clearing itself as confirmed cough.
 4. **Wet/dry classification.** Accepted recordings are evaluated by a separate logistic head on a 512-value HeAR embedding of a two-second acoustic region. Strong wet/dry cutoffs are 0.65 and 0.35. Intermediate scores can be tentative or unclear. Audio scores are project decision scores, not clinical probabilities.
-5. **Outputs.** Python builds the structured result and summary. The technical report can show rejection reasons, raw acoustic scores and corroborating time ranges. Gradio and browser JavaScript handle the guided UI, timing and prompt. The Python acoustic models run on the host, with cached pretrained checkpoints and local ONNX files.
+5. **Outputs.** Python builds the structured result and summary. The technical report can show rejection reasons, raw acoustic scores and corroborating time ranges. Gradio and browser JavaScript handle the guided UI and timer. Python handles Gemini requests and PDF generation. The Python acoustic models run on the host, with cached pretrained checkpoints and local ONNX files.
 
 ## Source map
 
 | File in `final_app/` | Role |
 |---|---|
-| `app.py` | Gradio interface, analysis orchestration, reports, timers, eligibility and browser prompt. |
+| `app.py` | Gradio interface, analysis orchestration, reports, timers, Gemini chat, and accepted-only PDF export. |
 | `audio_analysis.py` | Quality checks, normalized audio, analysis stages and spectrogram. |
 | `cough_detector.py` | Loads AST and implements score windows and initial decision rules. |
 | `ced_detector.py` | CED-Tiny/YAMNet ONNX inference and same-event corroboration. |
@@ -76,7 +78,7 @@ The offline experiment with **550 extra public source coughs** was never install
 
 ## Presentation outline and demo
 
-Open with the difference between recording quality, cough presence and acoustic type. Show the guided workflow. Explain why the system looks at overlapping windows and corroborates an event across models. Describe transfer learning and what was trained. Label results as standalone vs full app and disclose wet/dry coverage. Show a saved accepted cough, open the optional report and spectrogram, then run a silence or clipping control and show the rejection reason and absence of the chatbot prompt. Use a throat clear to demonstrate Uncertain. Keep saved inputs available because the presentation microphone may behave differently.
+Open with the difference between recording quality, cough presence and acoustic type. Show the guided workflow. Explain why the system looks at overlapping windows and corroborates an event across models. Describe transfer learning and what was trained. Label results as standalone vs full app and disclose wet/dry coverage. Show a saved accepted cough, open the optional report and spectrogram, then run a silence or clipping control and show the rejection reason and absence of Gemini chat and the PDF download button. Use a throat clear to demonstrate Uncertain. Keep saved inputs available because the presentation microphone may behave differently.
 
 ## Original technical sources
 

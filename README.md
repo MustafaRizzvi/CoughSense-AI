@@ -24,7 +24,12 @@ Open the local Gradio URL printed in the terminal. The app binds to this compute
 - **Cough Summary** gives the detected result and sound description first.
 - **Audio Quality Report** explains decisions and shows signal measurements and model scores.
 - **Log-Mel Spectrogram** shows sound energy over time and frequency.
-- **Create a chatbot prompt** is available after Accepted or Uncertain results. It combines findings and optional self-reported details as copyable browser-generated text. Those details do not affect acoustic detection.
+- **Download report** appears below the recording guide for Accepted results. It saves the Cough Summary, Audio Quality Report and Log-Mel Spectrogram together as a one-page PDF.
+- **Discuss with Gemini** opens a conversation after an Accepted or Uncertain result. Starting the chat sends the text summary and selected details to Google Gemini. The audio stays in CoughSense, and the selections do not affect detection.
+
+### Configure Gemini
+
+Set `GEMINI_API_KEY` in the server's environment. On Windows, the app also checks the saved user environment if the running process has no key. Leave `GEMINI_MODEL` unset to use Gemini 3.5 Flash-Lite. Use a billing-enabled project for real symptom data. [Google AI Studio key setup](https://ai.google.dev/gemini-api/docs/api-key) · [Gemini data-use terms](https://ai.google.dev/gemini-api/terms)
 
 ## Ollama experiment
 
