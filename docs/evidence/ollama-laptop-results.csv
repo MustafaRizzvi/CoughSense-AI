@@ -1,0 +1,100 @@
+source,clip,expected,mode,decision,seconds
+saved clips,forceful cough,cough,Spectrogram image,ACCEPTED,15.14
+saved clips,forceful cough,cough,Numerical sound features,REJECTED,0.7
+saved clips,forceful cough,cough,Labeled feature neighbors,ACCEPTED,0.64
+saved clips,soft cough,cough,Numerical sound features,REJECTED,0.82
+saved clips,soft cough,cough,Labeled feature neighbors,REJECTED,0.67
+saved clips,soft cough,cough,Spectrogram image,ACCEPTED,1.0
+saved clips,microphone cough,cough,Labeled feature neighbors,UNCERTAIN,0.69
+saved clips,microphone cough,cough,Spectrogram image,UNCERTAIN,0.97
+saved clips,microphone cough,cough,Numerical sound features,REJECTED,0.64
+saved clips,replayed cough,cough,Spectrogram image,ACCEPTED,0.91
+saved clips,replayed cough,cough,Numerical sound features,REJECTED,0.67
+saved clips,replayed cough,cough,Labeled feature neighbors,ACCEPTED,0.64
+saved clips,AC noise,non-cough,Numerical sound features,REJECTED,0.75
+saved clips,AC noise,non-cough,Labeled feature neighbors,REJECTED,0.64
+saved clips,AC noise,non-cough,Spectrogram image,UNCERTAIN,0.99
+saved clips,speech,non-cough,Labeled feature neighbors,REJECTED,0.66
+saved clips,speech,non-cough,Spectrogram image,REJECTED,1.01
+saved clips,speech,non-cough,Numerical sound features,REJECTED,0.66
+saved clips,throat clearing,non-cough,Spectrogram image,UNCERTAIN,0.94
+saved clips,throat clearing,non-cough,Numerical sound features,REJECTED,0.68
+saved clips,throat clearing,non-cough,Labeled feature neighbors,UNCERTAIN,0.66
+quality controls,silence,non-cough,Numerical sound features,REJECTED — Silent or near-silent recording.,0.01
+quality controls,silence,non-cough,Labeled feature neighbors,REJECTED — Silent or near-silent recording.,0.01
+quality controls,silence,non-cough,Spectrogram image,REJECTED — Silent or near-silent recording.,0.01
+quality controls,clipping,non-cough,Labeled feature neighbors,REJECTED — Microphone clipping.,0.01
+quality controls,clipping,non-cough,Spectrogram image,REJECTED — Microphone clipping.,0.01
+quality controls,clipping,non-cough,Numerical sound features,REJECTED — Microphone clipping.,0.01
+held-out VocalSound,speaker 01 cough,cough,Spectrogram image,ACCEPTED,0.92
+held-out VocalSound,speaker 01 cough,cough,Numerical sound features,REJECTED,0.61
+held-out VocalSound,speaker 01 cough,cough,Labeled feature neighbors,ACCEPTED,0.64
+held-out VocalSound,speaker 01 throat clearing,non-cough,Numerical sound features,REJECTED,0.71
+held-out VocalSound,speaker 01 throat clearing,non-cough,Labeled feature neighbors,UNCERTAIN,0.68
+held-out VocalSound,speaker 01 throat clearing,non-cough,Spectrogram image,ACCEPTED,0.88
+held-out VocalSound,speaker 02 cough,cough,Labeled feature neighbors,UNCERTAIN,0.68
+held-out VocalSound,speaker 02 cough,cough,Spectrogram image,ACCEPTED,0.92
+held-out VocalSound,speaker 02 cough,cough,Numerical sound features,REJECTED,0.66
+held-out VocalSound,speaker 02 throat clearing,non-cough,Spectrogram image,UNCERTAIN,0.96
+held-out VocalSound,speaker 02 throat clearing,non-cough,Numerical sound features,REJECTED,0.64
+held-out VocalSound,speaker 02 throat clearing,non-cough,Labeled feature neighbors,UNCERTAIN,0.65
+held-out VocalSound,speaker 03 cough,cough,Numerical sound features,REJECTED,0.63
+held-out VocalSound,speaker 03 cough,cough,Labeled feature neighbors,ACCEPTED,0.67
+held-out VocalSound,speaker 03 cough,cough,Spectrogram image,ACCEPTED,1.02
+held-out VocalSound,speaker 03 throat clearing,non-cough,Labeled feature neighbors,UNCERTAIN,0.73
+held-out VocalSound,speaker 03 throat clearing,non-cough,Spectrogram image,ACCEPTED,0.9
+held-out VocalSound,speaker 03 throat clearing,non-cough,Numerical sound features,REJECTED,0.68
+held-out VocalSound,speaker 04 cough,cough,Spectrogram image,ACCEPTED,0.9
+held-out VocalSound,speaker 04 cough,cough,Numerical sound features,REJECTED,0.64
+held-out VocalSound,speaker 04 cough,cough,Labeled feature neighbors,ACCEPTED,0.6
+held-out VocalSound,speaker 04 throat clearing,non-cough,Numerical sound features,REJECTED,0.67
+held-out VocalSound,speaker 04 throat clearing,non-cough,Labeled feature neighbors,UNCERTAIN,0.68
+held-out VocalSound,speaker 04 throat clearing,non-cough,Spectrogram image,ACCEPTED,0.94
+held-out VocalSound,speaker 05 cough,cough,Labeled feature neighbors,REJECTED,0.71
+held-out VocalSound,speaker 05 cough,cough,Spectrogram image,ACCEPTED,0.95
+held-out VocalSound,speaker 05 cough,cough,Numerical sound features,REJECTED,0.76
+held-out VocalSound,speaker 05 throat clearing,non-cough,Spectrogram image,ACCEPTED,0.9
+held-out VocalSound,speaker 05 throat clearing,non-cough,Numerical sound features,REJECTED,0.63
+held-out VocalSound,speaker 05 throat clearing,non-cough,Labeled feature neighbors,ACCEPTED,0.62
+held-out VocalSound,speaker 06 cough,cough,Numerical sound features,ACCEPTED,0.64
+held-out VocalSound,speaker 06 cough,cough,Labeled feature neighbors,UNCERTAIN,0.66
+held-out VocalSound,speaker 06 cough,cough,Spectrogram image,ACCEPTED,0.96
+held-out VocalSound,speaker 06 throat clearing,non-cough,Labeled feature neighbors,UNCERTAIN,0.73
+held-out VocalSound,speaker 06 throat clearing,non-cough,Spectrogram image,ACCEPTED,0.98
+held-out VocalSound,speaker 06 throat clearing,non-cough,Numerical sound features,REJECTED,0.78
+held-out VocalSound,speaker 07 cough,cough,Spectrogram image,ACCEPTED,0.92
+held-out VocalSound,speaker 07 cough,cough,Numerical sound features,REJECTED,0.67
+held-out VocalSound,speaker 07 cough,cough,Labeled feature neighbors,UNCERTAIN,0.71
+held-out VocalSound,speaker 07 throat clearing,non-cough,Numerical sound features,REJECTED,0.68
+held-out VocalSound,speaker 07 throat clearing,non-cough,Labeled feature neighbors,REJECTED,0.65
+held-out VocalSound,speaker 07 throat clearing,non-cough,Spectrogram image,ACCEPTED,0.91
+held-out VocalSound,speaker 08 cough,cough,Labeled feature neighbors,ACCEPTED,0.66
+held-out VocalSound,speaker 08 cough,cough,Spectrogram image,ACCEPTED,0.91
+held-out VocalSound,speaker 08 cough,cough,Numerical sound features,REJECTED,0.7
+held-out VocalSound,speaker 08 throat clearing,non-cough,Spectrogram image,ACCEPTED,0.93
+held-out VocalSound,speaker 08 throat clearing,non-cough,Numerical sound features,REJECTED,0.67
+held-out VocalSound,speaker 08 throat clearing,non-cough,Labeled feature neighbors,ACCEPTED,0.67
+held-out VocalSound,speaker 09 cough,cough,Numerical sound features,REJECTED,0.59
+held-out VocalSound,speaker 09 cough,cough,Labeled feature neighbors,ACCEPTED,0.67
+held-out VocalSound,speaker 09 cough,cough,Spectrogram image,UNCERTAIN,0.95
+held-out VocalSound,speaker 09 throat clearing,non-cough,Labeled feature neighbors,REJECTED,0.71
+held-out VocalSound,speaker 09 throat clearing,non-cough,Spectrogram image,UNCERTAIN,0.95
+held-out VocalSound,speaker 09 throat clearing,non-cough,Numerical sound features,ACCEPTED,0.68
+held-out VocalSound,speaker 10 cough,cough,Spectrogram image,ACCEPTED,0.95
+held-out VocalSound,speaker 10 cough,cough,Numerical sound features,REJECTED,0.74
+held-out VocalSound,speaker 10 cough,cough,Labeled feature neighbors,UNCERTAIN,0.67
+held-out VocalSound,speaker 10 throat clearing,non-cough,Numerical sound features,REJECTED,0.68
+held-out VocalSound,speaker 10 throat clearing,non-cough,Labeled feature neighbors,UNCERTAIN,0.65
+held-out VocalSound,speaker 10 throat clearing,non-cough,Spectrogram image,ACCEPTED,1.06
+held-out VocalSound,speaker 11 cough,cough,Labeled feature neighbors,UNCERTAIN,0.72
+held-out VocalSound,speaker 11 cough,cough,Spectrogram image,ACCEPTED,0.92
+held-out VocalSound,speaker 11 cough,cough,Numerical sound features,REJECTED,0.72
+held-out VocalSound,speaker 11 throat clearing,non-cough,Spectrogram image,ACCEPTED,1.0
+held-out VocalSound,speaker 11 throat clearing,non-cough,Numerical sound features,REJECTED,0.72
+held-out VocalSound,speaker 11 throat clearing,non-cough,Labeled feature neighbors,UNCERTAIN,0.65
+held-out VocalSound,speaker 12 cough,cough,Numerical sound features,REJECTED,0.62
+held-out VocalSound,speaker 12 cough,cough,Labeled feature neighbors,REJECTED,0.71
+held-out VocalSound,speaker 12 cough,cough,Spectrogram image,UNCERTAIN,0.94
+held-out VocalSound,speaker 12 throat clearing,non-cough,Labeled feature neighbors,ACCEPTED,0.69
+held-out VocalSound,speaker 12 throat clearing,non-cough,Spectrogram image,UNCERTAIN,0.99
+held-out VocalSound,speaker 12 throat clearing,non-cough,Numerical sound features,REJECTED,0.71

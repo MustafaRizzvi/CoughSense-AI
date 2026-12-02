@@ -1,0 +1,39 @@
+COUGHSENSE OFFLINE TRAINING EVALUATION
+
+This is a separate cough-presence model candidate. It was never installed.
+
+Training added 550 distinct public source cough recordings relative to the installed V2 head.
+  460 cough recordings from additional VocalSound speakers.
+   90 additional COUGHVID cough recordings.
+Augmented copies and non-cough examples are excluded from this count. The enlarged set used 730 VocalSound training speakers and 210 COUGHVID training recordings in total. The model is a logistic classifier on frozen Google HeAR embeddings. None of the user's recordings were included in training or cutoff selection.
+
+Standalone model results, measured on the same clips for both heads:
+
+                                      Installed V2           Offline 500+
+Coughs detected, held-out speakers    71 / 75                70 / 75
+Other sounds accepted, same set        7 / 113               11 / 113
+Coughs detected, simulated replay     66 / 75                66 / 75
+Other sounds accepted, replay           5 / 113                6 / 113
+Coughs detected, extra holdout         23 / 27                24 / 27
+Other sounds accepted, extra holdout    3 / 41                 2 / 41
+COUGHVID detections, original holdout  29 / 30                29 / 30
+COUGHVID detections, extra holdout       6 / 6                  6 / 6
+
+VocalSound train, cutoff-selection and held-out partitions are speaker-disjoint. COUGHVID partitions use unique recording IDs because public IDs do not establish unique speakers. Replay uses a filter and two echoes as a simulation. The app's complete audio gate uses additional models, so these numbers describe standalone heads only. The larger training set produced mixed results and is not a clear upgrade.
+
+The fitted candidate is CoughSense-detector-500plus.json.
+
+Full detector comparison with the candidate loaded temporarily in an isolated test process:
+  Three previously saved cough WAVs kept ACCEPTED.
+  The original soft cough kept UNCERTAIN. Its candidate head score was 0.686, above the 0.56 cutoff, but the app's YAMNet corroboration rule did not pass.
+  AC noise, silence, clipping, and speech-only controls kept REJECTED.
+  All eight throat-clearing controls kept their prior REJECTED or UNCERTAIN status.
+  Every installed status matched its candidate status across these 16 clips.
+  Verified byte-for-byte that all 15 installed Python and model files were unchanged. The candidate remains outside the installed project.
+The latest unsaved microphone take was not included in these checks.
+
+Data sources:
+  VocalSound authors: https://github.com/YuanGongND/vocalsound
+  VocalSound parquet mirror: https://huggingface.co/datasets/lmms-lab-audio/vocalsound
+  COUGHVID: https://zenodo.org/records/4048312
+  Google HeAR: https://huggingface.co/google/hear-pytorch

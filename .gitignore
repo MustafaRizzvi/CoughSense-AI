@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+.gradio/
+models/*.onnx
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.webm
+*.parquet
+*.zip
+spectrogram.png

@@ -1,0 +1,98 @@
+{
+  "saved clips": {
+    "Spectrogram image": {
+      "positive_total": 4,
+      "accepted_coughs": 3,
+      "negative_total": 3,
+      "accepted_non_coughs": 0,
+      "rejected_non_coughs": 1,
+      "uncertain_count": 3,
+      "unavailable_count": 0,
+      "median_seconds": 0.99
+    },
+    "Numerical sound features": {
+      "positive_total": 4,
+      "accepted_coughs": 0,
+      "negative_total": 3,
+      "accepted_non_coughs": 0,
+      "rejected_non_coughs": 3,
+      "uncertain_count": 0,
+      "unavailable_count": 0,
+      "median_seconds": 0.68
+    },
+    "Labeled feature neighbors": {
+      "positive_total": 4,
+      "accepted_coughs": 2,
+      "negative_total": 3,
+      "accepted_non_coughs": 0,
+      "rejected_non_coughs": 2,
+      "uncertain_count": 2,
+      "unavailable_count": 0,
+      "median_seconds": 0.66
+    }
+  },
+  "quality controls": {
+    "Spectrogram image": {
+      "positive_total": 0,
+      "accepted_coughs": 0,
+      "negative_total": 2,
+      "accepted_non_coughs": 0,
+      "rejected_non_coughs": 2,
+      "uncertain_count": 0,
+      "unavailable_count": 0,
+      "median_seconds": 0.01
+    },
+    "Numerical sound features": {
+      "positive_total": 0,
+      "accepted_coughs": 0,
+      "negative_total": 2,
+      "accepted_non_coughs": 0,
+      "rejected_non_coughs": 2,
+      "uncertain_count": 0,
+      "unavailable_count": 0,
+      "median_seconds": 0.01
+    },
+    "Labeled feature neighbors": {
+      "positive_total": 0,
+      "accepted_coughs": 0,
+      "negative_total": 2,
+      "accepted_non_coughs": 0,
+      "rejected_non_coughs": 2,
+      "uncertain_count": 0,
+      "unavailable_count": 0,
+      "median_seconds": 0.01
+    }
+  },
+  "held-out VocalSound": {
+    "Spectrogram image": {
+      "positive_total": 12,
+      "accepted_coughs": 10,
+      "negative_total": 12,
+      "accepted_non_coughs": 9,
+      "rejected_non_coughs": 0,
+      "uncertain_count": 5,
+      "unavailable_count": 0,
+      "median_seconds": 0.94
+    },
+    "Numerical sound features": {
+      "positive_total": 12,
+      "accepted_coughs": 1,
+      "negative_total": 12,
+      "accepted_non_coughs": 1,
+      "rejected_non_coughs": 11,
+      "uncertain_count": 0,
+      "unavailable_count": 0,
+      "median_seconds": 0.68
+    },
+    "Labeled feature neighbors": {
+      "positive_total": 12,
+      "accepted_coughs": 5,
+      "negative_total": 12,
+      "accepted_non_coughs": 3,
+      "rejected_non_coughs": 2,
+      "uncertain_count": 12,
+      "unavailable_count": 0,
+      "median_seconds": 0.67
+    }
+  }
+}

@@ -1,0 +1,19 @@
+clip,method,decision,seconds
+forceful cough,Spectrogram image,ACCEPTED,6.09
+forceful cough,Numerical sound features,REJECTED,0.65
+forceful cough,Labeled feature neighbors,ACCEPTED,0.62
+soft cough,Spectrogram image,ACCEPTED,0.88
+soft cough,Numerical sound features,REJECTED,0.7
+soft cough,Labeled feature neighbors,REJECTED,0.69
+background AC,Spectrogram image,UNCERTAIN,0.98
+background AC,Numerical sound features,REJECTED,0.68
+background AC,Labeled feature neighbors,REJECTED,0.68
+throat clearing,Spectrogram image,UNCERTAIN,0.93
+throat clearing,Numerical sound features,REJECTED,0.65
+throat clearing,Labeled feature neighbors,UNCERTAIN,0.65
+silence,Spectrogram image,REJECTED — Silent or near-silent recording.,0.01
+silence,Numerical sound features,REJECTED — Silent or near-silent recording.,0.01
+silence,Labeled feature neighbors,REJECTED — Silent or near-silent recording.,0.01
+clipping,Spectrogram image,REJECTED — Microphone clipping.,0.01
+clipping,Numerical sound features,REJECTED — Microphone clipping.,0.01
+clipping,Labeled feature neighbors,REJECTED — Microphone clipping.,0.01

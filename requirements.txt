@@ -1,0 +1,10 @@
+gradio==6.17.3
+librosa==0.11.0
+matplotlib==3.11.2
+numpy==2.4.6
+onnxruntime==1.32.0
+Pillow==12.3.0
+soundfile==0.14.0
+torch==2.11.0
+torchaudio==2.11.0
+transformers==4.50.3
